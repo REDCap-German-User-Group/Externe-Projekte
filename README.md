@@ -15,7 +15,7 @@ Ein Eintrag muss mindestens umfassen:
 - Eine kurze Beschreibung, was am verlinkten Ort aufzufinden ist
 
 ```
-## Titel
+### Titel
 
 - Kategorie: Name
 - Schlagworte: Schlagwort1, Schlagwort2
