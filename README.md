@@ -26,11 +26,14 @@ Beschreibungstext
 
 ## Kategorien
 
+- Werkzeuge
+- Formularentwicklung
+
 Die Liste der (vorgeschlagenen) Kategorien wird laufend ergänzt werden.
 
 ## Links
 
-## REDCap Studio
+### REDCap Studio
 
 - Kategorie: Werkzeuge und Formularentwicklung
 - Schlagworte: Data Dictionary, Fragebogen, OCR, CSV, Qualitätssicherung
