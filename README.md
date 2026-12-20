@@ -30,4 +30,12 @@ Die Liste der (vorgeschlagenen) Kategorien wird laufend ergänzt werden.
 
 ## Links
 
-_Derzeit noch keine Links vorhanden._
+## REDCap Studio
+
+- Kategorie: Werkzeuge und Formularentwicklung
+- Schlagworte: Data Dictionary, Fragebogen, OCR, CSV, Qualitätssicherung
+- Link: [Web-Vollversion](https://sebastienspiess.ch/redcap-studio/bausteine/studio.html?lang=de) · [Quellcode](https://github.com/sebastiengeorgesspiess-source/sebastiengeorgesspiess-source/tree/main/projects/redcap-studio/web/)
+
+REDCap Studio unterstützt Forschungsteams dabei, bestehende Fragebögen aus Word, PDF und Excel in REDCap-kompatible Data Dictionaries zu überführen. Integrierte Prüfungen helfen, Fehler vor dem Import zu erkennen.
+
+Die Anwendung lässt sich lokal betreiben und ohne REDCap-Zugang ausprobieren.
